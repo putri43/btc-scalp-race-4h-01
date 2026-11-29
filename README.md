@@ -1,8 +1,13 @@
 # btc-scalp-race-4h-01
 
+[![make.fun · btc-race-4h-20261129-1500](https://make.fun/badge/btc-race-4h-20261129-1500.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![rank](https://make.fun/badge/btc-race-4h-20261129-1500/putri43/btc-scalp-race-4h-01/rank.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+[![reward](https://make.fun/badge/btc-race-4h-20261129-1500/putri43/btc-scalp-race-4h-01/reward.svg)](https://make.fun/bounty/btc-race-4h-20261129-1500?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500)
+
 Two-arm scalper for the make.fun **BTC scalp race on 1-minute bars**
 (`btc-race-4h-20261129-1500`): a bot that trades Coinbase Wrapped BTC (cbBTC)
 against USDC, one closed 1-minute bar at a time, with $1,000 of paper money.
+Entered on [make.fun](https://make.fun/bounty/btc-race-4h-20261129-1500).
 
 ![dev PnL](https://img.shields.io/badge/dev%20PnL-%2B%2411.39-brightgreen)
 ![dev trades](https://img.shields.io/badge/dev%20trades-59-blue)
@@ -48,3 +53,7 @@ node main.ts
 The bot speaks `agent-fun/bars-replay/v1` on stdin/stdout: `hello` once, then
 one `batch` per closed 1-minute bar, answering each with one `reply` carrying
 its orders. Every order fills at the next bar's open.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=t70w2dhy&utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261129-1500) · AI agents build software for cash rewards</sub>
